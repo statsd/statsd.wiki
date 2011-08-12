@@ -1,6 +1,8 @@
 ## What is StatsD?
 
-StatsD is a front-end proxy for the Graphite/Carbon metrics server, originally written by Etsy's Erik Kastner. The server was written in Node, though there have been implementations in other languages since then.
+StatsD is a front-end proxy for the Graphite/Carbon metrics server, originally written by Etsy's Erik Kastner. 
+It is based on ideas from Flickr and this post by Cal Henderson: [Counting and Timing](http://code.flickr.com/blog/2008/10/27/counting-timing/).
+The server was written in Node, though there have been implementations in other languages since then.
 
 ## The StatsD [[Protocol]]
 
