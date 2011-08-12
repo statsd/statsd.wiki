@@ -1,4 +1,10 @@
-Welcome to the statsd wiki!
+## What is StatsD?
+
+If you have to ask... :-)
+
+## The StatsD [[Protocol]]
+
+Coming soon...
 
 ## Implementations
 
