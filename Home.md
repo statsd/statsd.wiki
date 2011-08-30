@@ -19,3 +19,4 @@ Coming soon...
 * [Django-Statsd](https://github.com/WoLpH/django-statsd) -- Django client
 * [PHP client](https://gist.github.com/1065177/5f7debc212724111f9f500733c626416f9f54ee6)
 * [Perl Net::StatsD::Client](https://github.com/sivy/statsd-client)
+* [Clojure client](https://github.com/pyr/clj-statsd)
