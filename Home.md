@@ -21,4 +21,4 @@ Coming soon...
 * [Perl Net::StatsD::Client](https://github.com/sivy/statsd-client)
 * [Clojure client](https://github.com/pyr/clj-statsd)
 * [gographite](https://github.com/amir/gographite) -- Server in Go
-* [Java client](https://github.com/nzjess/statsd-over-slf4j) -- Java client with SLF4J logging tie-in
+* [Statsd over SLF4J](https://github.com/nzjess/statsd-over-slf4j) -- Java client with SLF4J logging tie-in
