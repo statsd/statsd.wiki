@@ -22,3 +22,4 @@ Coming soon...
 * [Clojure client](https://github.com/pyr/clj-statsd)
 * [gographite](https://github.com/amir/gographite) -- Server in Go
 * [Statsd over SLF4J](https://github.com/nzjess/statsd-over-slf4j) -- Java client with SLF4J logging tie-in
+* [pystatsd](https://github.com/jsocol/pystatsd) -- Python client
