@@ -10,8 +10,9 @@ Coming soon...
 
 ## Implementations
 
+* [Net::Statsd](https://github.com/cosimo/perl5-net-statsd) -- Perl client, also available on [CPAN](https://metacpan.org/module/Net::Statsd)
+* [Net::StatsD::Client](https://github.com/sivy/statsd-client) -- Perl client, not available on CPAN
 * [Py-Statsd](https://github.com/sivy/py-statsd) -- Server and Client
-* sivy's [Statsd-Client](https://github.com/sivy/statsd-client) -- perl client (Net::Client::StatsD)
 * [Node-Statsd](https://github.com/sivy/node-statsd) -- Node.js client
 * [Ruby-Statsd](https://github.com/fetep/ruby-statsd) -- Ruby server
 * dawanda's [Statsd-Client](https://github.com/dawanda/statsd-client) -- Ruby client
@@ -19,7 +20,6 @@ Coming soon...
 * [Django-Statsd](https://github.com/WoLpH/django-statsd) -- Django client
 * [PHP client](https://gist.github.com/1065177/5f7debc212724111f9f500733c626416f9f54ee6)
 * [php-statsd](https://github.com/seejohnrun/php-statsd) and Spark
-* [Perl Net::StatsD::Client](https://github.com/sivy/statsd-client)
 * [Clojure client](https://github.com/pyr/clj-statsd)
 * [gographite](https://github.com/amir/gographite) -- Server in Go
 * [io-statsd](https://github.com/seejohnrun/io-statsd) -- StatsD Client for Io
