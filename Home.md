@@ -25,3 +25,4 @@ Coming soon...
 * [io-statsd](https://github.com/seejohnrun/io-statsd) -- StatsD Client for Io
 * [Statsd over SLF4J](https://github.com/nzjess/statsd-over-slf4j) -- Java client with SLF4J logging tie-in
 * [pystatsd](https://github.com/jsocol/pystatsd) -- Python client
+* [C client](https://github.com/romanbsd/statsd-c-client) -- A trivial C client
