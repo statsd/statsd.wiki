@@ -26,3 +26,4 @@ Coming soon...
 * [Statsd over SLF4J](https://github.com/nzjess/statsd-over-slf4j) -- Java client with SLF4J logging tie-in
 * [pystatsd](https://github.com/jsocol/pystatsd) -- Python client
 * [C client](https://github.com/romanbsd/statsd-c-client) -- A trivial C client
+* [play-statsd](https://github.com/vznet/play-statsd) -- Play Framework 2.0 client for Java and Scala
