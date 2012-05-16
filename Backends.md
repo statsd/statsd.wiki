@@ -1,0 +1,5 @@
+# Overview
+StatsD supports pluggable backends and comes with a graphite backend. Additional backends can be distributed and installed as simple npm packages.
+
+## Available backends
+- [amqp-backend](https://github.com/mrtazz/statsd-amqp-backend)
