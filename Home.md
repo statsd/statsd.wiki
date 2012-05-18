@@ -29,4 +29,4 @@ Coming soon...
 * [play-statsd](https://github.com/vznet/play-statsd) -- Play Framework 2.0 client for Java and Scala
 
 ## Backends
-* [statsd-socket.io](https://github.com/Chatham/statsd-socket.io) -- StatsD backend to emit stats over socket.io
+See [Backends](https://github.com/etsy/statsd/wiki/Backends)
