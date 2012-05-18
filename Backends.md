@@ -4,3 +4,5 @@ StatsD supports pluggable backends and comes with a graphite backend. Additional
 ## Available backends
 - [amqp-backend](https://github.com/mrtazz/statsd-amqp-backend)
 - [ganglia-backend](https://github.com/jbuchbinder/statsd-ganglia-backend)
+- [librato-backend](https://github.com/librato/statsd-librato-backend)
+- [socket.io-backend](https://github.com/Chatham/statsd-socket.io)
