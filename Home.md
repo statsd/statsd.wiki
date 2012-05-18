@@ -27,3 +27,6 @@ Coming soon...
 * [pystatsd](https://github.com/jsocol/pystatsd) -- Python client
 * [C client](https://github.com/romanbsd/statsd-c-client) -- A trivial C client
 * [play-statsd](https://github.com/vznet/play-statsd) -- Play Framework 2.0 client for Java and Scala
+
+## Backends
+* [statsd-socket.io](https://github.com/Chatham/statsd-socket.io) -- StatsD backend to emit stats over socket.io
