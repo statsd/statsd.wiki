@@ -12,6 +12,7 @@ Coming soon...
 
 * [Py-Statsd](https://github.com/sivy/py-statsd) -- Server and Client
 * [Ruby-Statsd](https://github.com/fetep/ruby-statsd) -- Ruby server
+* [statsd-c](https://github.com/jbuchbinder/statsd-c) -- Server in C
 * [gographite](https://github.com/amir/gographite) -- Server in Go
 
 ## Client Implementations
