@@ -20,6 +20,7 @@ Coming soon...
 * [Net::StatsD::Client](https://github.com/sivy/statsd-client) -- Perl client, not available on CPAN
 * [Py-Statsd](https://github.com/sivy/py-statsd) -- Server and Client
 * [Node-Statsd](https://github.com/sivy/node-statsd) -- Node.js client
+* [node-statsd-client](https://github.com/msiebuhr/node-statsd-client) -- Node.js client
 * dawanda's [Statsd-Client](https://github.com/dawanda/statsd-client) -- Ruby client
 * [Python-Statsd](https://github.com/WoLpH/python-statsd) -- Python client
 * [Django-Statsd](https://github.com/WoLpH/django-statsd) -- Django client
