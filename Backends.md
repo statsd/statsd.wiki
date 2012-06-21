@@ -8,3 +8,4 @@ StatsD supports pluggable backends and comes with a graphite backend. Additional
 - [socket.io-backend](https://github.com/Chatham/statsd-socket.io)
 - [statsd-backend](https://github.com/dynmeth/statsd-backend)
 - [mongo-backend](https://github.com/dynmeth/mongo-statsd-backend)
+- [datadog-backend](https://github.com/datadog/statsd)
