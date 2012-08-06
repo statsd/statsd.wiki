@@ -14,6 +14,7 @@ Coming soon...
 * [Ruby-Statsd](https://github.com/fetep/ruby-statsd) -- Ruby server
 * [statsd-c](https://github.com/jbuchbinder/statsd-c) -- Server in C
 * [gographite](https://github.com/amir/gographite) -- Server in Go
+* [statsdpy](https://github.com/pandemicsyn/statsdpy) -- Python/eventlet Server
 
 ## Client Implementations
 
