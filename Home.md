@@ -34,7 +34,8 @@ Coming soon...
 * [pystatsd](https://github.com/jsocol/pystatsd) -- Python client
 * [C client](https://github.com/romanbsd/statsd-c-client) -- A trivial C client
 * [play-statsd](https://github.com/vznet/play-statsd) -- Play Framework 2.0 client for Java and Scala
-* [NStatsD.Client] (https://github.com/robbihun/NStatsD.Client) -- .NET 4.0 client
+* [NStatsD.Client](https://github.com/robbihun/NStatsD.Client) -- .NET 4.0 client
+* [go-statsd-client](https://github.com/cactus/go-statsd-client) -- Simple Go client
 
 ## Backends
 See [Backends](https://github.com/etsy/statsd/wiki/Backends)
