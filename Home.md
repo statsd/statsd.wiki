@@ -15,6 +15,7 @@ Coming soon...
 * [statsd-c](https://github.com/jbuchbinder/statsd-c) -- Server in C
 * [gographite](https://github.com/amir/gographite) -- Server in Go
 * [statsdpy](https://github.com/pandemicsyn/statsdpy) -- Python/eventlet Server
+* [clj-statsd-svr](https://github.com/netmelody/clj-statsd-svr) -- Clojure server
 
 ## Client Implementations
 A number of client libraries have been contributed:
