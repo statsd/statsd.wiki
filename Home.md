@@ -37,6 +37,7 @@ A number of client libraries have been contributed:
 * [Django-Statsd](https://github.com/WoLpH/django-statsd) -- Django client
 
 **Ruby**
+* [statsd](https://github.com/reinh/statsd/) -- Ruby client
 * [Statsd-Client](https://github.com/dawanda/statsd-client) -- Ruby client
 
 **Perl**
