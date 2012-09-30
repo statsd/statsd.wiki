@@ -12,3 +12,4 @@ StatsD supports pluggable backends and comes with a graphite backend. Additional
 - [monitis backend](https://github.com/jeremiahshirk/statsd-monitis-backend)
 - [instrumental backend](https://github.com/collectiveidea/statsd-instrumental-backend)
 - [hosted graphite backend](https://github.com/hostedgraphite/statsdplugin)
+- [statsd aggregation backend](https://github.com/wanelo/gossip_girl)
