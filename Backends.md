@@ -9,3 +9,6 @@ StatsD supports pluggable backends and comes with a graphite backend. Additional
 - [statsd-backend](https://github.com/dynmeth/statsd-backend)
 - [mongo-backend](https://github.com/dynmeth/mongo-statsd-backend)
 - [datadog-backend](https://github.com/datadog/statsd)
+- [monitis backend](https://github.com/jeremiahshirk/statsd-monitis-backend)
+- [instrumental backend](https://github.com/collectiveidea/statsd-instrumental-backend)
+- [hosted graphite backend](https://github.com/hostedgraphite/statsdplugin)
