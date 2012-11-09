@@ -10,40 +10,40 @@ Coming soon...
 
 ## Server Implementations
 
-* [Py-Statsd](https://github.com/sivy/py-statsd) -- Server and Client
-* [Ruby-Statsdserver](https://github.com/fetep/ruby-statsdserver) -- Ruby server
-* [statsd-c](https://github.com/jbuchbinder/statsd-c) -- Server in C
-* [gographite](https://github.com/amir/gographite) -- Server in Go
-* [statsdpy](https://github.com/pandemicsyn/statsdpy) -- Python/eventlet Server
-* [clj-statsd-svr](https://github.com/netmelody/clj-statsd-svr) -- Clojure server
+* [Py-Statsd](https://github.com/sivy/py-statsd) — Server and Client
+* [Ruby-Statsdserver](https://github.com/fetep/ruby-statsdserver) — Ruby server
+* [statsd-c](https://github.com/jbuchbinder/statsd-c) — Server in C
+* [gographite](https://github.com/amir/gographite) — Server in Go
+* [statsdpy](https://github.com/pandemicsyn/statsdpy) — Python/eventlet Server
+* [clj-statsd-svr](https://github.com/netmelody/clj-statsd-svr) — Clojure server
 
 ## Client Implementations
 A number of client libraries have been contributed:
 
 **Node**
-* [linx](https://github.com/dscape/lynx) -- Node.js client used by Mozilla, Nodejitsu, etc.
-* [Node-Statsd](https://github.com/sivy/node-statsd) -- Node.js client
-* [node-statsd-client](https://github.com/msiebuhr/node-statsd-client) -- Node.js client
-* [node-statsd-instrument](https://github.com/syrio/node-statsd-instrument) -- Node.js client
+* [linx](https://github.com/dscape/lynx) — Node.js client used by Mozilla, Nodejitsu, etc.
+* [Node-Statsd](https://github.com/sivy/node-statsd) — Node.js client
+* [node-statsd-client](https://github.com/msiebuhr/node-statsd-client) — Node.js client
+* [node-statsd-instrument](https://github.com/syrio/node-statsd-instrument) — Node.js client
 
 **Java**
-* [java-statsd-client](https://github.com/youdevise/java-statsd-client) -- Lightweight (zero deps) Java client
-* [Statsd over SLF4J](https://github.com/nzjess/statsd-over-slf4j) -- Java client with SLF4J logging tie-in
-* [play-statsd](https://github.com/vznet/play-statsd) -- Play Framework 2.0 client for Java and Scala
+* [java-statsd-client](https://github.com/youdevise/java-statsd-client) — Lightweight (zero deps) Java client
+* [Statsd over SLF4J](https://github.com/nzjess/statsd-over-slf4j) — Java client with SLF4J logging tie-in
+* [play-statsd](https://github.com/vznet/play-statsd) — Play Framework 2.0 client for Java and Scala
 
 **Python**
-* [Py-Statsd](https://github.com/sivy/py-statsd) -- Server and Client
-* [Python-Statsd](https://github.com/WoLpH/python-statsd) -- Python client
-* [pystatsd](https://github.com/jsocol/pystatsd) -- Python client
-* [Django-Statsd](https://github.com/WoLpH/django-statsd) -- Django client
+* [Py-Statsd](https://github.com/sivy/py-statsd) — Server and Client
+* [Python-Statsd](https://github.com/WoLpH/python-statsd) — Python client
+* [pystatsd](https://github.com/jsocol/pystatsd) — Python client
+* [Django-Statsd](https://github.com/WoLpH/django-statsd) — Django client
 
 **Ruby**
-* [statsd](https://github.com/reinh/statsd/) -- Ruby client
-* [Statsd-Client](https://github.com/dawanda/statsd-client) -- Ruby client
+* [statsd](https://github.com/reinh/statsd/) — Ruby client
+* [Statsd-Client](https://github.com/dawanda/statsd-client) — Ruby client
 
 **Perl**
-* [Net::Statsd](https://github.com/cosimo/perl5-net-statsd) -- Perl client, also available on [CPAN](https://metacpan.org/module/Net::Statsd)
-* [Net::StatsD::Client](https://github.com/sivy/statsd-client) -- Perl client, not available on CPAN
+* [Net::Statsd](https://github.com/cosimo/perl5-net-statsd) — Perl client, also available on [CPAN](https://metacpan.org/module/Net::Statsd)
+* [Net::StatsD::Client](https://github.com/sivy/statsd-client) — Perl client, not available on CPAN
 
 **PHP**
 * [PHP client](https://gist.github.com/1065177/5f7debc212724111f9f500733c626416f9f54ee6)
@@ -53,17 +53,17 @@ A number of client libraries have been contributed:
 * [Clojure client](https://github.com/pyr/clj-statsd)
 
 **Io**
-* [io-statsd](https://github.com/seejohnrun/io-statsd) -- StatsD Client for Io
+* [io-statsd](https://github.com/seejohnrun/io-statsd) — StatsD Client for Io
 
 **C**
-* [C client](https://github.com/romanbsd/statsd-c-client) -- A trivial C client
+* [C client](https://github.com/romanbsd/statsd-c-client) — A trivial C client
 
 **.NET**
-* [NStatsD.Client](https://github.com/robbihun/NStatsD.Client) -- .NET 4.0 client
-* [C# client](https://github.com/7digital/statsd-csharp-client) -- C# client
+* [NStatsD.Client](https://github.com/robbihun/NStatsD.Client) — .NET 4.0 client
+* [C# client](https://github.com/7digital/statsd-csharp-client) — C# client
 
 **Go**
-* [go-statsd-client](https://github.com/cactus/go-statsd-client) -- Simple Go client
+* [go-statsd-client](https://github.com/cactus/go-statsd-client) — Simple Go client
 
 ## Backends
 See [Backends](https://github.com/etsy/statsd/wiki/Backends)
