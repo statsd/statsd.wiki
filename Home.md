@@ -21,6 +21,7 @@ Coming soon...
 A number of client libraries have been contributed:
 
 **Node**
+* [linx](https://github.com/dscape/lynx) -- Node.js client used by Mozilla, Nodejitsu, etc.
 * [Node-Statsd](https://github.com/sivy/node-statsd) -- Node.js client
 * [node-statsd-client](https://github.com/msiebuhr/node-statsd-client) -- Node.js client
 * [node-statsd-instrument](https://github.com/syrio/node-statsd-instrument) -- Node.js client
