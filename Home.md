@@ -65,5 +65,8 @@ A number of client libraries have been contributed:
 **Go**
 * [go-statsd-client](https://github.com/cactus/go-statsd-client) — Simple Go client
 
+**PowerShell**
+* [powershell-statsd](https://github.com/joehack3r/powershell-statsd) - PowerShell client
+
 ## Backends
 See [Backends](https://github.com/etsy/statsd/wiki/Backends)
