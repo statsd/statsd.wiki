@@ -13,3 +13,4 @@ StatsD supports pluggable backends and comes with a graphite backend. Additional
 - [instrumental backend](https://github.com/collectiveidea/statsd-instrumental-backend)
 - [hosted graphite backend](https://github.com/hostedgraphite/statsdplugin)
 - [statsd aggregation backend](https://github.com/wanelo/gossip_girl)
+- [zabbix-backend](https://github.com/parkerd/statsd-zabbix-backend)
