@@ -25,6 +25,7 @@ A number of client libraries have been contributed:
 * [Node-Statsd](https://github.com/sivy/node-statsd) — Node.js client
 * [node-statsd-client](https://github.com/msiebuhr/node-statsd-client) — Node.js client
 * [node-statsd-instrument](https://github.com/syrio/node-statsd-instrument) — Node.js client
+* [statistik](https://github.com/godmodelabs/statistik) - Node.js client with timers & CLI
 
 **Java**
 * [java-statsd-client](https://github.com/youdevise/java-statsd-client) — Lightweight (zero deps) Java client
@@ -48,6 +49,7 @@ A number of client libraries have been contributed:
 **PHP**
 * [PHP client](https://gist.github.com/1065177/5f7debc212724111f9f500733c626416f9f54ee6)
 * [php-statsd](https://github.com/seejohnrun/php-statsd) and Spark
+* [php-statsd-client](https://github.com/godmodelabs/php-statsd-client) - supports SplClassLoader
 
 **Clojure**
 * [Clojure client](https://github.com/pyr/clj-statsd)
@@ -67,6 +69,9 @@ A number of client libraries have been contributed:
 
 **PowerShell**
 * [powershell-statsd](https://github.com/joehack3r/powershell-statsd) - PowerShell client
+
+**Browser**
+* [StatsC](https://github.com/godmodelabs/statsc) - Push stats to StatsD from the browser!
 
 ## Backends
 See [Backends](https://github.com/etsy/statsd/wiki/Backends)
