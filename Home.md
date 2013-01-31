@@ -13,6 +13,7 @@ Coming soon...
 * [Py-Statsd](https://github.com/sivy/py-statsd) — Server and Client
 * [Ruby-Statsdserver](https://github.com/fetep/ruby-statsdserver) — Ruby server
 * [statsd-c](https://github.com/jbuchbinder/statsd-c) — Server in C
+* [statsite](git://github.com/armon/statsite.git) - Server in C
 * [gographite](https://github.com/amir/gographite) — Server in Go
 * [statsdpy](https://github.com/pandemicsyn/statsdpy) — Python/eventlet Server
 * [clj-statsd-svr](https://github.com/netmelody/clj-statsd-svr) — Clojure server
