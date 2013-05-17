@@ -77,3 +77,6 @@ A number of client libraries have been contributed:
 
 ## Backends
 See [Backends](https://github.com/etsy/statsd/wiki/Backends)
+
+## Blog Posts and Links
+[StatsD on HackerNotes](http://thehackernotes.com/etsy/statsd)
