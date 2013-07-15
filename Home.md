@@ -75,6 +75,10 @@ A number of client libraries have been contributed:
 **Browser**
 * [StatsC](https://github.com/godmodelabs/statsc) - Push stats to StatsD from the browser!
 
+## Tools
+
+* [statsd-tg](http://octo.it/statsd-tg) – StatsD traffic generator; generates dummy traffic for load testing (C)
+
 ## Backends
 See [Backends](https://github.com/etsy/statsd/wiki/Backends)
 
