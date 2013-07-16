@@ -15,6 +15,7 @@ Coming soon...
 * [statsd-c](https://github.com/jbuchbinder/statsd-c) — Server in C
 * [statsite](https://github.com/armon/statsite.git) - Server in C
 * [gographite](https://github.com/amir/gographite) — Server in Go
+* [statsdaemon](https://github.com/bitly/statsdaemon) - Server in Go
 * [statsdpy](https://github.com/pandemicsyn/statsdpy) — Python/eventlet Server
 * [clj-statsd-svr](https://github.com/netmelody/clj-statsd-svr) — Clojure server
 * [Net::Statsd::Server](https://github.com/cosimo/perl5-net-statsd-server) — Perl server, also available on [CPAN](https://metacpan.org/module/Net::Statsd::Server)
