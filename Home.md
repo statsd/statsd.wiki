@@ -70,6 +70,9 @@ A number of client libraries have been contributed:
 **Go**
 * [go-statsd-client](https://github.com/cactus/go-statsd-client) — Simple Go client
 
+**Varnish**
+* [libvmod-statsd](https://github.com/jib/libvmod-statsd) - StatsD client to send stats straight from [Varnish](http://varnish-cache.org)
+
 **PowerShell**
 * [powershell-statsd](https://github.com/joehack3r/powershell-statsd) - PowerShell client
 
