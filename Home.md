@@ -83,6 +83,9 @@ A number of client libraries have been contributed:
 **Browser**
 * [StatsC](https://github.com/godmodelabs/statsc) - Push stats to StatsD from the browser!
 
+**Cocoa**
+* [MCStatsd](https://github.com/Marketcircle/MCStatsd) - Cocoa client
+
 ## Tools
 
 * [statsd-tg](http://octo.it/statsd-tg) – StatsD traffic generator; generates dummy traffic for load testing (C)
