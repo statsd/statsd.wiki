@@ -15,3 +15,4 @@ StatsD supports pluggable backends and comes with a graphite backend. Additional
 - [statsd aggregation backend](https://github.com/wanelo/gossip_girl)
 - [zabbix-backend](https://github.com/parkerd/statsd-zabbix-backend)
 - [opentsdb backend](https://github.com/emurphy/statsd-opentsdb-backend)
+- [mysql-backend](https://github.com/fradinni/nodejs-statsd-mysql-backend)
