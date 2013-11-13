@@ -8,6 +8,7 @@ StatsD supports pluggable backends and comes with a graphite backend. Additional
 - [socket.io-backend](https://github.com/Chatham/statsd-socket.io)
 - [statsd-backend](https://github.com/dynmeth/statsd-backend)
 - [mongo-backend](https://github.com/dynmeth/mongo-statsd-backend)
+- [mysql-backend](https://github.com/fradinni/nodejs-statsd-mysql-backend)
 - [datadog-backend](https://github.com/datadog/statsd)
 - [monitis backend](https://github.com/jeremiahshirk/statsd-monitis-backend)
 - [instrumental backend](https://github.com/collectiveidea/statsd-instrumental-backend)
@@ -15,4 +16,3 @@ StatsD supports pluggable backends and comes with a graphite backend. Additional
 - [statsd aggregation backend](https://github.com/wanelo/gossip_girl)
 - [zabbix-backend](https://github.com/parkerd/statsd-zabbix-backend)
 - [opentsdb backend](https://github.com/emurphy/statsd-opentsdb-backend)
-- [mysql-backend](https://github.com/fradinni/nodejs-statsd-mysql-backend)
