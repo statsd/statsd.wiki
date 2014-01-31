@@ -88,6 +88,9 @@ A number of client libraries have been contributed:
 **Cocoa**
 * [MCStatsd](https://github.com/Marketcircle/MCStatsd) - Cocoa client
 
+**ActionScript**
+* [flash-statsd](https://github.com/simongregory/flash-statsd) - Flash client
+
 ## Tools
 
 * [statsd-tg](http://octo.it/statsd-tg) – StatsD traffic generator; generates dummy traffic for load testing (C)
