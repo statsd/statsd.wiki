@@ -65,6 +65,9 @@ A number of client libraries have been contributed:
 **C**
 * [C client](https://github.com/romanbsd/statsd-c-client) — A trivial C client
 
+**CPP**
+* [CPP client](https://github.com/talebook/statsd-client-cpp) — StatsD Client in CPP
+
 **.NET**
 * [NStatsD.Client](https://github.com/robbihun/NStatsD.Client) — .NET 4.0 client
 * [C# client](https://github.com/goncalopereira/statsd-csharp-client) — C# client
