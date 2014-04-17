@@ -17,3 +17,4 @@ StatsD supports pluggable backends and comes with a graphite backend. Additional
 - [zabbix-backend](https://github.com/parkerd/statsd-zabbix-backend)
 - [opentsdb backend](https://github.com/emurphy/statsd-opentsdb-backend)
 - [influxdb backend](https://github.com/bernd/statsd-influxdb-backend)
+- [stackdriver backend](https://github.com/Stackdriver/stackdriver-statsd-backend)
