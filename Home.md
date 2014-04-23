@@ -30,6 +30,7 @@ A number of client libraries have been contributed:
 * [node-statsd-client](https://github.com/msiebuhr/node-statsd-client) — Node.js client
 * [node-statsd-instrument](https://github.com/syrio/node-statsd-instrument) — Node.js client
 * [statistik](https://github.com/godmodelabs/statistik) - Node.js client with timers & CLI
+* [statsy](https://github.com/segmentio/statsy) - clean idiomatic statsd client
 
 **Java**
 * [java-statsd-client](https://github.com/youdevise/java-statsd-client) — Lightweight (zero deps) Java client
