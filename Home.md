@@ -96,6 +96,9 @@ A number of client libraries have been contributed:
 **ActionScript**
 * [flash-statsd](https://github.com/simongregory/flash-statsd) - Flash client
 
+**WordPress**
+* [wordpress-statsd](https://github.com/uglyrobot/wordpress-statsd) - WordPress Plugin
+
 ## Tools
 
 * [statsd-tg](http://octo.it/statsd-tg) – StatsD traffic generator; generates dummy traffic for load testing (C)
