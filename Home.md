@@ -73,6 +73,7 @@ A number of client libraries have been contributed:
 * [NStatsD.Client](https://github.com/robbihun/NStatsD.Client) — .NET 4.0 client
 * [C# client](https://github.com/goncalopereira/statsd-csharp-client) — C# client
 * [graphite-client](https://github.com/peschuster/graphite-client) — .NET client library for StatsD and Graphite
+* [StatsC](https://bitbucket.org/pavlos256/statsc) - An asynchronous client with built-in support for batching
 
 **Go**
 * [go-statsd-client](https://github.com/cactus/go-statsd-client) — Simple Go client
