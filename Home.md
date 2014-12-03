@@ -78,6 +78,7 @@ A number of client libraries have been contributed:
 **Go**
 * [go-statsd-client](https://github.com/cactus/go-statsd-client) — Simple Go client
 * [g2s](https://github.com/peterbourgon/g2s)
+* [StatsD](https://github.com/quipo/statsd)
 
 **Apache**
 * [mod_statsd](https://github.com/jib/mod_statsd) - StatsD client to send stats straight from [Apache](https://modules.apache.org/)
