@@ -13,10 +13,11 @@ Coming soon...
 * [Py-Statsd](https://github.com/sivy/py-statsd) — Server and Client
 * [Ruby-Statsdserver](https://github.com/fetep/ruby-statsdserver) — Ruby server
 * [statsd-c](https://github.com/jbuchbinder/statsd-c) — Server in C
-* [statsite](https://github.com/armon/statsite.git) - Server in C
+* [statsite](https://github.com/armon/statsite.git) — Server in C
 * [gographite](https://github.com/amir/gographite) — Server in Go
-* [statsdaemon (bitly)](https://github.com/bitly/statsdaemon) - Server in Go
-* [statsdaemon (vimeo)](https://github.com/vimeo/statsdaemon) - Server in Go
+* [statsdaemon (bitly)](https://github.com/bitly/statsdaemon) — Server in Go
+* [statsdaemon (vimeo)](https://github.com/vimeo/statsdaemon) — Server in Go
+* [gostatsd](https://github.com/kisielk/gostatsd) — Server in Go
 * [statsdpy](https://github.com/pandemicsyn/statsdpy) — Python/eventlet Server
 * [clj-statsd-svr](https://github.com/netmelody/clj-statsd-svr) — Clojure server
 * [Net::Statsd::Server](https://github.com/cosimo/perl5-net-statsd-server) — Perl server, also available on [CPAN](https://metacpan.org/module/Net::Statsd::Server)
@@ -79,7 +80,6 @@ A number of client libraries have been contributed:
 * [go-statsd-client](https://github.com/cactus/go-statsd-client) — Simple Go client
 * [g2s](https://github.com/peterbourgon/g2s)
 * [StatsD](https://github.com/quipo/statsd)
-* [gostatsd](https://github.com/kisielk/gostatsd)
 
 **Apache**
 * [mod_statsd](https://github.com/jib/mod_statsd) - StatsD client to send stats straight from [Apache](https://modules.apache.org/)
