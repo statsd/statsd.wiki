@@ -37,6 +37,8 @@ A number of client libraries have been contributed:
 * [java-statsd-client](https://github.com/youdevise/java-statsd-client) — Lightweight (zero deps) Java client
 * [Statsd over SLF4J](https://github.com/nzjess/statsd-over-slf4j) — Java client with SLF4J logging tie-in
 * [play-statsd](https://github.com/vznet/play-statsd) — Play Framework 2.0 client for Java and Scala
+* [statsd-netty](https://github.com/flozano/statsd-netty) — Netty-based Java 8 client
+
 
 **Python**
 * [Py-Statsd](https://github.com/sivy/py-statsd) — Server and Client
