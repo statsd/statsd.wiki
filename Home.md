@@ -55,6 +55,7 @@ A number of client libraries have been contributed:
 * [Net::StatsD::Client](https://github.com/sivy/statsd-client) — Perl client, not available on CPAN
 
 **PHP**
+* [Metrics](https://github.com/beberlei/metrics#metrics)
 * [PHP client](https://gist.github.com/1065177/5f7debc212724111f9f500733c626416f9f54ee6)
 * [php-statsd](https://github.com/seejohnrun/php-statsd) and Spark
 * [php-statsd-client](https://github.com/godmodelabs/php-statsd-client) - supports SplClassLoader
