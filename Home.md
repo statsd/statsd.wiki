@@ -60,6 +60,7 @@ A number of client libraries have been contributed:
 * [php-statsd](https://github.com/seejohnrun/php-statsd) and Spark
 * [php-statsd-client](https://github.com/godmodelabs/php-statsd-client) - supports SplClassLoader
 * [statsd-php-client](https://github.com/iFixit/statsd-php-client) - Minimalist performant client
+* [phpLeague-statsd-client] (https://github.com/thephpleague/statsd) - Php League StatsD client
 
 **Clojure**
 * [Clojure client](https://github.com/pyr/clj-statsd)
