@@ -108,6 +108,9 @@ A number of client libraries have been contributed:
 **WordPress**
 * [wordpress-statsd](https://github.com/uglyrobot/wordpress-statsd) - WordPress Plugin
 
+**Haskell**
+* [statsd-client](https://github.com/keithduncan/statsd-client)
+
 ## Tools
 
 * [statsd-tg](http://octo.it/statsd-tg) – StatsD traffic generator; generates dummy traffic for load testing (C)
