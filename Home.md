@@ -99,7 +99,7 @@ A number of client libraries have been contributed:
 **Browser**
 * [StatsC](https://github.com/godmodelabs/statsc) - Push stats to StatsD from the browser!
 
-**Cocoa**
+**Objective-C**
 * [MCStatsd](https://github.com/Marketcircle/MCStatsd) - Cocoa client
 
 **ActionScript**
