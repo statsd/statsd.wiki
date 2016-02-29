@@ -10,17 +10,21 @@ Coming soon...
 
 ## Server Implementations
 
+* [brubeck](https://github.com/github/brubeck) - Sever in C
+* [clj-statsd-svr](https://github.com/netmelody/clj-statsd-svr) — Clojure server
+* [gographite](https://github.com/amir/gographite) — Server in Go
+* [gostatsd](https://github.com/kisielk/gostatsd) — Server in Go
+* [Net::Statsd::Server](https://github.com/cosimo/perl5-net-statsd-server) — Perl server, also available on [CPAN](https://metacpan.org/module/Net::Statsd::Server)
 * [Py-Statsd](https://github.com/sivy/py-statsd) — Server and Client
 * [Ruby-Statsdserver](https://github.com/fetep/ruby-statsdserver) — Ruby server
 * [statsd-c](https://github.com/jbuchbinder/statsd-c) — Server in C
-* [statsite](https://github.com/armon/statsite.git) — Server in C
-* [gographite](https://github.com/amir/gographite) — Server in Go
 * [statsdaemon (bitly)](https://github.com/bitly/statsdaemon) — Server in Go
 * [statsdaemon (vimeo)](https://github.com/vimeo/statsdaemon) — Server in Go
-* [gostatsd](https://github.com/kisielk/gostatsd) — Server in Go
+* [statsdcc](https://github.com/wayfair/statsdcc) - Server in C++
 * [statsdpy](https://github.com/pandemicsyn/statsdpy) — Python/eventlet Server
-* [clj-statsd-svr](https://github.com/netmelody/clj-statsd-svr) — Clojure server
-* [Net::Statsd::Server](https://github.com/cosimo/perl5-net-statsd-server) — Perl server, also available on [CPAN](https://metacpan.org/module/Net::Statsd::Server)
+* [statsite](https://github.com/armon/statsite.git) — Server in C
+
+
 
 ## Client Implementations
 A number of client libraries have been contributed:
