@@ -10,7 +10,7 @@ Coming soon...
 
 ## Server Implementations
 
-* [brubeck](https://github.com/github/brubeck) - Sever in C
+* [brubeck](https://github.com/github/brubeck) - Server in C
 * [clj-statsd-svr](https://github.com/netmelody/clj-statsd-svr) — Clojure server
 * [gographite](https://github.com/amir/gographite) — Server in Go
 * [gostatsd](https://github.com/kisielk/gostatsd) — Server in Go
