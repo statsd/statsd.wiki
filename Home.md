@@ -66,6 +66,7 @@ A number of client libraries have been contributed:
 * [statsd-php-client](https://github.com/iFixit/statsd-php-client) - Minimalist performant client
 * [phpLeague-statsd-client](https://github.com/thephpleague/statsd) - Php League StatsD client
 * [statsd-php-client](https://github.com/liuggio/statsd-php-client) - optimized client with monolog and symfony2 integrations available
+* [statsd-php](https://github.com/domnikl/statsd-php) - PSR-4 compatible client
 
 **Clojure**
 * [Clojure client](https://github.com/pyr/clj-statsd)
