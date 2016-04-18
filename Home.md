@@ -113,6 +113,9 @@ A number of client libraries have been contributed:
 **WordPress**
 * [wordpress-statsd](https://github.com/uglyrobot/wordpress-statsd) - WordPress Plugin
 
+**Drupal**
+* [StatsD](https://www.drupal.org/project/statsd) - Drupal module
+
 **Haskell**
 * [statsd-client](https://github.com/keithduncan/statsd-client)
 
