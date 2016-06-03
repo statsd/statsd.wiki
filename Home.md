@@ -13,7 +13,7 @@ Coming soon...
 * [brubeck](https://github.com/github/brubeck) - Server in C
 * [clj-statsd-svr](https://github.com/netmelody/clj-statsd-svr) — Clojure server
 * [gographite](https://github.com/amir/gographite) — Server in Go
-* [gostatsd](https://github.com/kisielk/gostatsd) — Server in Go
+* [gostatsd](https://github.com/atlassian/gostatsd) — Server in Go
 * [Net::Statsd::Server](https://github.com/cosimo/perl5-net-statsd-server) — Perl server, also available on [CPAN](https://metacpan.org/module/Net::Statsd::Server)
 * [Py-Statsd](https://github.com/sivy/py-statsd) — Server and Client
 * [Ruby-Statsdserver](https://github.com/fetep/ruby-statsdserver) — Ruby server
