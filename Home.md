@@ -51,8 +51,9 @@ A number of client libraries have been contributed:
 * [Django-Statsd](https://github.com/WoLpH/django-statsd) — Django client
 
 **Ruby**
-* [statsd](https://github.com/reinh/statsd/) — Ruby client
-* [Statsd-Client](https://github.com/dawanda/statsd-client) — Ruby client
+* [statsd-instrument](https://github.com/Shopify/statsd-instrument) — Ruby client
+* [statsd](https://github.com/reinh/statsd/) — Ruby client (needs new maintainer)
+* [Statsd-Client](https://github.com/dawanda/statsd-client) — Ruby client (not maintained)
 
 **Perl**
 * [Net::Statsd](https://github.com/cosimo/perl5-net-statsd) — Perl client, also available on [CPAN](https://metacpan.org/module/Net::Statsd)
