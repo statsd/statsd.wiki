@@ -58,6 +58,7 @@ A number of client libraries have been contributed:
 **Perl**
 * [Net::Statsd](https://github.com/cosimo/perl5-net-statsd) — Perl client, also available on [CPAN](https://metacpan.org/module/Net::Statsd)
 * [Net::StatsD::Client](https://github.com/sivy/statsd-client) — Perl client, not available on CPAN
+* [Etsy::StatsD](https://github.com/sanbeg/Etsy-Statsd) - Perl client, also available on [CPAN] (https://metacpan.org/module/Etsy::StatsD)
 
 **PHP**
 * [Metrics](https://github.com/beberlei/metrics#metrics)
