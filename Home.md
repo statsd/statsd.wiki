@@ -124,6 +124,9 @@ A number of client libraries have been contributed:
 **Haskell**
 * [statsd-client](https://github.com/keithduncan/statsd-client)
 
+**R**
+* [rstatsd](https://github.com/stumpyfr/rstatsd)
+
 ## Tools
 
 * [statsd-tg](http://octo.it/statsd-tg) – StatsD traffic generator; generates dummy traffic for load testing (C)
