@@ -128,6 +128,9 @@ A number of client libraries have been contributed:
 **R**
 * [rstatsd](https://github.com/stumpyfr/rstatsd)
 
+**Lua**
+* [lua-statsd](https://github.com/stvp/lua-statsd-client)
+
 ## Tools
 
 * [statsd-tg](http://octo.it/statsd-tg) – StatsD traffic generator; generates dummy traffic for load testing (C)
