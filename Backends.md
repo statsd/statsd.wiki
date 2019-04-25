@@ -19,3 +19,4 @@ StatsD supports pluggable backends and comes with a graphite backend. Additional
 - [influxdb backend](https://github.com/bernd/statsd-influxdb-backend)
 - [stackdriver backend](https://github.com/Stackdriver/stackdriver-statsd-backend)
 - [couchdb-backend](https://github.com/sysadminmike/couch-statsd-backend)
+- [elasticsearch backend](https://github.com/reconbot/elasticsearch-statsd-backend)
