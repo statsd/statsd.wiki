@@ -92,6 +92,7 @@ A number of client libraries have been contributed:
 * [JustEat.StatsD](https://github.com/justeat/JustEat.StatsD) — A .NET library for publishing metrics to statsd. Targets both .NET full framework and .NET Standard 2.0.
 
 **Go**
+* [GoE](https://godoc.org/github.com/pascaldekloe/goe/metrics) — Minimal & Performant
 * [go-statsd-client](https://github.com/cactus/go-statsd-client) — Simple Go client
 * [g2s](https://github.com/peterbourgon/g2s)
 * [StatsD](https://github.com/quipo/statsd)
