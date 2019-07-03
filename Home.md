@@ -132,6 +132,8 @@ A number of client libraries have been contributed:
 **Lua**
 * [lua-statsd](https://github.com/stvp/lua-statsd-client)
 
+**Nim**
+* [statsd_client](https://github.com/FedericoCeratto/nim-statsd-client)
 ## Tools
 
 * [statsd-tg](http://octo.it/statsd-tg) – StatsD traffic generator; generates dummy traffic for load testing (C)
