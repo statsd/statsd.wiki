@@ -110,6 +110,7 @@ A number of client libraries have been contributed:
 **Browser**
 * [StatsC](https://github.com/godmodelabs/statsc) - Push stats to StatsD from the browser!
 * [StatsD HTTP Proxy](https://github.com/sokil/statsd-http-proxy) - HTTP proxy to StatsD with REST interface for using in browsers
+* [StatsD HTTP Client](https://github.com/Molyakos/statsd-http-client) - StatsD client over http for using in browsers
 
 **Objective-C**
 * [MCStatsd](https://github.com/Marketcircle/MCStatsd) - Cocoa client
