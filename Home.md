@@ -135,6 +135,8 @@ A number of client libraries have been contributed:
 
 **Nim**
 * [statsd_client](https://github.com/FedericoCeratto/nim-statsd-client)
+* [nim-metrics](https://github.com/status-im/nim-metrics) - supports StatsD, Carbon and Prometheus
+
 ## Tools
 
 * [statsd-tg](http://octo.it/statsd-tg) – StatsD traffic generator; generates dummy traffic for load testing (C)
