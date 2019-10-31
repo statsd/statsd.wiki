@@ -23,6 +23,7 @@ Coming soon...
 * [statsdaemon (vimeo)](https://github.com/vimeo/statsdaemon) — Server in Go
 * [statsdcc](https://github.com/wayfair/statsdcc) - Server in C++
 * [statsdpy](https://github.com/pandemicsyn/statsdpy) — Python/eventlet Server
+* [Statsify](https://bitbucket.org/aeroclub-it/statsify) - Server in C#
 * [statsite](https://github.com/armon/statsite.git) — Server in C
 
 
@@ -90,6 +91,7 @@ A number of client libraries have been contributed:
 * [graphite-client](https://github.com/peschuster/graphite-client) — .NET client library for StatsD and Graphite
 * [StatsC](https://bitbucket.org/pavlos256/statsc) — An asynchronous client with built-in support for batching
 * [JustEat.StatsD](https://github.com/justeat/JustEat.StatsD) — A .NET library for publishing metrics to statsd. Targets both .NET full framework and .NET Standard 2.0.
+* [Statsify](https://bitbucket.org/aeroclub-it/statsify) - .NET client
 
 **Go**
 * [GoE](https://godoc.org/github.com/pascaldekloe/goe/metrics) — Minimal & Performant
