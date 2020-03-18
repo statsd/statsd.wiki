@@ -142,6 +142,7 @@ A number of client libraries have been contributed:
 ## Tools
 
 * [statsd-tg](http://octo.it/statsd-tg) – StatsD traffic generator; generates dummy traffic for load testing (C)
+* [statsd-vis](https://github.com/rapidloop/statsd-vis) – StatsD server with built-in web UI with which you can visualize graphs.
 
 ## Backends
 See [Backends](https://github.com/etsy/statsd/wiki/Backends)
