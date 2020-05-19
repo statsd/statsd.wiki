@@ -25,6 +25,7 @@ Coming soon...
 * [statsdpy](https://github.com/pandemicsyn/statsdpy) — Python/eventlet Server
 * [Statsify](https://bitbucket.org/aeroclub-it/statsify) - Server in C#
 * [statsite](https://github.com/armon/statsite.git) — Server in C
+* [bioyino](https://github.com/avito-tech/bioyino) — High performance multithreaded server written in Rust
 
 
 
