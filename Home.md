@@ -95,6 +95,7 @@ A number of client libraries have been contributed:
 * [Statsify](https://bitbucket.org/aeroclub-it/statsify) - .NET client
 
 **Go**
+* [go-statsd](https://github.com/smira/go-statsd) - Go statsd client library with zero allocation overhead, great performance and reconnects
 * [GoE](https://godoc.org/github.com/pascaldekloe/goe/metrics) — Minimal & Performant
 * [go-statsd-client](https://github.com/cactus/go-statsd-client) — Simple Go client
 * [g2s](https://github.com/peterbourgon/g2s)
