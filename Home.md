@@ -104,9 +104,10 @@ A number of client libraries have been contributed:
 * [go-statsd](https://github.com/smira/go-statsd) - Go statsd client library with zero allocation overhead, great performance and reconnects
 * [GoE](https://godoc.org/github.com/pascaldekloe/goe/metrics) — Minimal & Performant
 * [go-statsd-client](https://github.com/cactus/go-statsd-client) — Simple Go client
-* [g2s](https://github.com/peterbourgon/g2s)
+* [g2s](https://github.com/peterbourgon/g2s) (unmaintained)
 * [StatsD](https://github.com/quipo/statsd)
-* [statsd](https://github.com/alexcesaro/statsd) — A simple and very fast StatsD client
+* [alexcesaro/statsd](https://github.com/alexcesaro/statsd) (unmaintained) — A simple and very fast StatsD client
+* [joeycumines/statsd](https://github.com/joeycumines/statsd) — Backwards compatible fork of alexcesaro/statsd
 
 **Apache**
 * [mod_statsd](https://github.com/jib/mod_statsd) - StatsD client to send stats straight from [Apache](https://modules.apache.org/)
